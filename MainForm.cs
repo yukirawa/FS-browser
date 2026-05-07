@@ -1,8 +1,8 @@
 namespace FS_browser
 {
-    public partial class ManForm : Form
+    public partial class MainForm : Form
     {
-        public ManForm()
+        public MainForm()
         {
             InitializeComponent();
         }

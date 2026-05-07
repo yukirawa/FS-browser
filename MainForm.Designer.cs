@@ -1,6 +1,6 @@
 ﻿namespace FS_browser
 {
-    partial class ManForm
+    partial class MainForm
     {
         /// <summary>
         ///  Required designer variable.
@@ -29,6 +29,8 @@
         private void InitializeComponent()
         {
             webView21 = new Microsoft.Web.WebView2.WinForms.WebView2();
+            Address_var = new TextBox();
+            access = new Button();
             ((System.ComponentModel.ISupportInitialize)webView21).BeginInit();
             SuspendLayout();
             // 
@@ -43,20 +45,42 @@
             webView21.TabIndex = 0;
             webView21.ZoomFactor = 1D;
             // 
+            // Address_var
+            // 
+            Address_var.Location = new Point(12, 12);
+            Address_var.Name = "Address_var";
+            Address_var.Size = new Size(662, 31);
+            Address_var.TabIndex = 1;
+            Address_var.Text = "アドレスバー";
+            // 
+            // access
+            // 
+            access.Location = new Point(680, 12);
+            access.Name = "access";
+            access.Size = new Size(34, 31);
+            access.TabIndex = 2;
+            access.Text = "A";
+            access.UseVisualStyleBackColor = true;
+            // 
             // ManForm
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(723, 458);
+            Controls.Add(access);
+            Controls.Add(Address_var);
             Controls.Add(webView21);
             Name = "ManForm";
             Text = "Form1";
             ((System.ComponentModel.ISupportInitialize)webView21).EndInit();
             ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
 
         private Microsoft.Web.WebView2.WinForms.WebView2 webView21;
+        private TextBox Address_var;
+        private Button access;
     }
 }
